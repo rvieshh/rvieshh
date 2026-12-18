@@ -24,11 +24,11 @@ demos available on request.
 
 | Project | What it is |
 | --- | --- |
-| **Sekudil** — [live demo](https://mail.sekudil.store) | Self-hosted disposable inbox platform. Addresses are permanent while access is scoped per visitor, inboxes can be password-locked, and mail is pushed to the browser over SSE in about 20 ms instead of being polled. |
+| **Sekudil** — [Check Now](https://mail.sekudil.store) | Self-hosted disposable inbox platform. Addresses are permanent while access is scoped per visitor, inboxes can be password-locked, and mail is pushed to the browser over SSE in about 20 ms instead of being polled. |
 | **Dibrez** | Marketplace for digital goods: multi-seller, with seller-owned payment and fulfilment providers, and localized English and Indonesian routes. |
 | **Mebalih** | Streaming platform for movies, drama and anime — S3-backed media, custom video player, NextAuth. |
-| **Hubina** | Landing page for a SaaS product, and where the design system reused across the other projects came from. |
-| **Rqn** | Personal web profile. |
+| **Hubina** — [Check Now](https://pointkita.com) | SMTP & Email API Pay-As-You-Go. Cheapest price with guaranteed quality. |
+| **PointKita** — [Check Now](https://pointkita.com) | Top up the cheapest and most trusted games & game vouchers. 24/7 automatic process, final price without hidden costs. |
 
 ## Tools I reach for
 
