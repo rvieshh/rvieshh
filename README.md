@@ -1,6 +1,6 @@
 # Hi, I'm Randika
 
-**Full-stack developer — Denpasar, Bali.** I build web products end to end:
+**Vibe Coder — Denpasar, Bali.** I build web products end to end:
 Next.js and TypeScript in front, PostgreSQL and Prisma behind, self-hosted on my
 own VPS with nginx and PM2.
 
@@ -15,6 +15,7 @@ access control, and treating every uploaded file as hostile.
 | **[kliqs](https://github.com/rvieshh/kliqs)** | URL shortener with QR codes and traffic analytics — [live at kliqs.me](https://kliqs.me). |
 | **[presensia](https://github.com/rvieshh/presensia)** | School attendance by QR code, built to work with the cheap USB keyboard-wedge scanners schools already own, and hardened for a shared kiosk device. |
 | **[smartlab](https://github.com/rvieshh/smartlab)** | Lab monitoring: device registry, telemetry ingest with row-level security, and reading history. |
+| **[telusur](https://github.com/rvieshh/telusur)** | Public infrastructure transparency platform. |
 
 ## Private & client work
 
@@ -36,4 +37,4 @@ demos available on request.
 
 ## Right now
 
-Building **[Sekudil](https://mail.sekudil.store)** and a personal portfolio site.
+Building **[Telusur](https://telusur.hubina.net)**.
